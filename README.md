@@ -1,6 +1,6 @@
 # Paper Consumption in the Digital Age: Environmental Impacts & Sustainable Alternatives
 
-> ### 🌐 Live Website: [https://kartikagrawal2200.github.io/Environment-CHE-110-project/](https://kartikagrawal2200.github.io/Environment-CHE-110-project/)
+> ### 🌐 Live Website: [https://github.com/kartikagrawal2200/Ecolearn](https://github.com/kartikagrawal2200/Ecolearn)
 > **👉 Click the link above to explore the live, interactive multi-page web platform directly in your browser!**
 
 [![Live Website](https://img.shields.io/badge/Live%20Site-Visit%20Platform-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kartikagrawal2200.github.io/Environment-CHE-110-project/)
